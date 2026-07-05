@@ -1,0 +1,12 @@
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\bin\Debug\net10.0\CustomerApp.Domain.deps.json
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\bin\Debug\net10.0\CustomerApp.Domain.dll
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\bin\Debug\net10.0\CustomerApp.Domain.pdb
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\obj\Debug\net10.0\CustomerApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\obj\Debug\net10.0\CustomerApp.Domain.AssemblyInfoInputs.cache
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\obj\Debug\net10.0\CustomerApp.Domain.AssemblyInfo.cs
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\obj\Debug\net10.0\CustomerApp.Domain.csproj.CoreCompileInputs.cache
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\obj\Debug\net10.0\CustomerApp.Domain.sourcelink.json
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\obj\Debug\net10.0\CustomerApp.Domain.dll
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\obj\Debug\net10.0\refint\CustomerApp.Domain.dll
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\obj\Debug\net10.0\CustomerApp.Domain.pdb
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\CustomerApp\CustomerApp.Domain\obj\Debug\net10.0\ref\CustomerApp.Domain.dll

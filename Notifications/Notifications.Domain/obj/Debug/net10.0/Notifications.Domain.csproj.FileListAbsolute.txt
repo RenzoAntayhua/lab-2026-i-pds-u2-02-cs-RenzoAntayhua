@@ -1,0 +1,12 @@
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\bin\Debug\net10.0\Notifications.Domain.deps.json
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\bin\Debug\net10.0\Notifications.Domain.dll
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\bin\Debug\net10.0\Notifications.Domain.pdb
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\obj\Debug\net10.0\Notifications.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\obj\Debug\net10.0\Notifications.Domain.AssemblyInfoInputs.cache
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\obj\Debug\net10.0\Notifications.Domain.AssemblyInfo.cs
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\obj\Debug\net10.0\Notifications.Domain.csproj.CoreCompileInputs.cache
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\obj\Debug\net10.0\Notifications.Domain.sourcelink.json
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\obj\Debug\net10.0\Notifications.Domain.dll
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\obj\Debug\net10.0\refint\Notifications.Domain.dll
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\obj\Debug\net10.0\Notifications.Domain.pdb
+D:\Labs Patrones\Unidad 2\lab-2026-i-pds-u2-02-cs-RenzoAntayhua\Notifications\Notifications.Domain\obj\Debug\net10.0\ref\Notifications.Domain.dll
